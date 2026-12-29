@@ -1,0 +1,4 @@
+[
+  {"input":["  Oslo  ","","A  B","\tZürich"],"expected":["Oslo","","A  B","Zürich"]},
+  {"input":["\t","a\nb"],"expected":["","a\nb"]}
+]
