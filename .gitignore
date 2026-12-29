@@ -1,0 +1,4 @@
+__pycache__/
+*.oxideplugin
+.env*
+dist/

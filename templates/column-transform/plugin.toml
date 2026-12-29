@@ -1,0 +1,17 @@
+publisher = "example"
+id = "trim-edges"
+version = "1.0.0"
+apiVersion = 1
+minAppVersion = "1.0.0"
+name = "Trim edges"
+category = "Cleaning"
+description = "Remove spaces and tabs around each value."
+example = "  Oslo  → Oslo"
+icon = "text"
+runtime = "luau"
+entry = "main.luau"
+scopes = ["column"]
+permissions = ["readColumn", "appendColumns"]
+output = "appendColumns"
+outputColumnSuffix = "_trimmed"
+batchable = true
